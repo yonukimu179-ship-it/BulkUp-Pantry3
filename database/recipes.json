@@ -1,0 +1,738 @@
+[
+  {
+    "recipe_id": "R001",
+    "name": "鶏むね肉とブロッコリーの炒め物",
+    "description": "低脂肪で高タンパクな鶏むね肉とブロッコリーのヘルシーな炒め物。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "鶏むね肉", "quantity_g": 200},
+      {"item_name": "ブロッコリー", "quantity_g": 150},
+      {"item_name": "オリーブオイル", "quantity_g": 10},
+      {"item_name": "塩", "quantity_g": 2},
+      {"item_name": "胡椒", "quantity_g": 1}
+    ]
+  },
+  {
+    "recipe_id": "R002",
+    "name": "豚ロース生姜焼き",
+    "description": "甘辛い生姜ダレで味わう豚ロースの定番料理。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "豚ロース", "quantity_g": 180},
+      {"item_name": "生姜", "quantity_g": 15},
+      {"item_name": "醤油", "quantity_g": 30},
+      {"item_name": "みりん", "quantity_g": 20},
+      {"item_name": "砂糖", "quantity_g": 10}
+    ]
+  },
+  {
+    "recipe_id": "R003",
+    "name": "オートミールプロテインパンケーキ",
+    "description": "素早く作れて高タンパクな朝食パンケーキ。",
+    "main_category": "朝食",
+    "meal_type_preference": ["breakfast"],
+    "servings": 1,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "オートミール", "quantity_g": 50},
+      {"item_name": "プロテインパウダー", "quantity_g": 35},
+      {"item_name": "卵Mサイズ", "quantity_g": 50},
+      {"item_name": "牛乳", "quantity_g": 100}
+    ]
+  },
+  {
+    "recipe_id": "R004",
+    "name": "鮭の塩焼きと玄米ごはん",
+    "description": "シンプルに塩焼きした鮭と栄養豊富な玄米ご飯の組み合わせ。",
+    "main_category": "魚料理",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "鮭切り身", "quantity_g": 160},
+      {"item_name": "玄米ごはん", "quantity_g": 200},
+      {"item_name": "塩", "quantity_g": 2}
+    ]
+  },
+  {
+    "recipe_id": "R005",
+    "name": "豆腐と野菜のヘルシースープ",
+    "description": "豆腐を使った低カロリーで栄養満点の野菜スープ。",
+    "main_category": "スープ",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 3,
+    "is_side_dish": true,
+    "ingredients": [
+      {"item_name": "豆腐", "quantity_g": 150},
+      {"item_name": "にんじん", "quantity_g": 100},
+      {"item_name": "玉ねぎ", "quantity_g": 80},
+      {"item_name": "ほうれん草", "quantity_g": 50},
+      {"item_name": "だし汁", "quantity_g": 500}
+    ]
+  },
+  {
+    "recipe_id": "R006",
+    "name": "鶏レバーの甘辛煮",
+    "description": "栄養価の高い鶏レバーを甘辛く煮た一品。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": true,
+    "ingredients": [
+      {"item_name": "鶏レバー", "quantity_g": 120},
+      {"item_name": "醤油", "quantity_g": 30},
+      {"item_name": "砂糖", "quantity_g": 15},
+      {"item_name": "みりん", "quantity_g": 20}
+    ]
+  },
+  {
+    "recipe_id": "R007",
+    "name": "牛もも肉のステーキ",
+    "description": "ヘルシーな赤身肉のステーキ。シンプルに味付け。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["dinner"],
+    "servings": 1,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "牛もも肉", "quantity_g": 200},
+      {"item_name": "塩", "quantity_g": 3},
+      {"item_name": "胡椒", "quantity_g": 1}
+    ]
+  },
+  {
+    "recipe_id": "R008",
+    "name": "高タンパク納豆卵かけご飯",
+    "description": "納豆と卵を使った栄養満点の朝ごはん。",
+    "main_category": "朝食",
+    "meal_type_preference": ["breakfast"],
+    "servings": 1,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "納豆", "quantity_g": 50},
+      {"item_name": "卵Mサイズ", "quantity_g": 50},
+      {"item_name": "白米ごはん", "quantity_g": 150},
+      {"item_name": "醤油", "quantity_g": 5}
+    ]
+  },
+  {
+    "recipe_id": "R009",
+    "name": "豚肩ロースの生姜焼き",
+    "description": "豚肩ロースを使った昔ながらの生姜焼き。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "豚肩ロース", "quantity_g": 180},
+      {"item_name": "生姜", "quantity_g": 20},
+      {"item_name": "醤油", "quantity_g": 35},
+      {"item_name": "みりん", "quantity_g": 25}
+    ]
+  },
+  {
+    "recipe_id": "R010",
+    "name": "玄米サラダボウル",
+    "description": "玄米と新鮮な野菜をたっぷり使ったヘルシーサラダ。",
+    "main_category": "サラダ",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "玄米ごはん", "quantity_g": 150},
+      {"item_name": "トマト", "quantity_g": 50},
+      {"item_name": "きゅうり", "quantity_g": 50},
+      {"item_name": "アボカド", "quantity_g": 60},
+      {"item_name": "レモン汁", "quantity_g": 10}
+    ]
+  },
+  {
+    "recipe_id": "R011",
+    "name": "エビとブロッコリーのアヒージョ風",
+    "description": "ニンニクとオリーブオイルで作るスペイン風のエビとブロッコリー。",
+    "main_category": "魚介料理",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "エビ", "quantity_g": 150},
+      {"item_name": "ブロッコリー", "quantity_g": 100},
+      {"item_name": "オリーブオイル", "quantity_g": 30},
+      {"item_name": "ニンニク", "quantity_g": 10},
+      {"item_name": "塩", "quantity_g": 2}
+    ]
+  },
+  {
+    "recipe_id": "R012",
+    "name": "ほうれん草と鶏むね肉のクリーム煮",
+    "description": "鶏むね肉とほうれん草をクリームで煮込んだ一品。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["dinner"],
+    "servings": 3,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "鶏むね肉", "quantity_g": 200},
+      {"item_name": "ほうれん草", "quantity_g": 150},
+      {"item_name": "生クリーム", "quantity_g": 100},
+      {"item_name": "玉ねぎ", "quantity_g": 50},
+      {"item_name": "バター", "quantity_g": 20}
+    ]
+  },
+  {
+    "recipe_id": "R013",
+    "name": "高野豆腐の煮物",
+    "description": "たんぱく質豊富な高野豆腐を使った和風煮物。",
+    "main_category": "副菜",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 3,
+    "is_side_dish": true,
+    "ingredients": [
+      {"item_name": "高野豆腐", "quantity_g": 100},
+      {"item_name": "醤油", "quantity_g": 25},
+      {"item_name": "みりん", "quantity_g": 15},
+      {"item_name": "だし", "quantity_g": 200}
+    ]
+  },
+  {
+    "recipe_id": "R014",
+    "name": "豆腐のチャンプルー",
+    "description": "沖縄風、豆腐と野菜の炒め物。",
+    "main_category": "副菜",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": true,
+    "ingredients": [
+      {"item_name": "豆腐", "quantity_g": 200},
+      {"item_name": "ピーマン", "quantity_g": 100},
+      {"item_name": "もやし", "quantity_g": 100},
+      {"item_name": "卵Mサイズ", "quantity_g": 50}
+    ]
+  },
+  {
+    "recipe_id": "R015",
+    "name": "牛肉と野菜のオイスター炒め",
+    "description": "オイスターソースで味付けした牛肉と野菜の炒め物。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "牛もも肉", "quantity_g": 150},
+      {"item_name": "ピーマン", "quantity_g": 50},
+      {"item_name": "たまねぎ", "quantity_g": 50},
+      {"item_name": "オイスターソース", "quantity_g": 20}
+    ]
+  },
+  {
+    "recipe_id": "R016",
+    "name": "豚ひき肉の麻婆豆腐",
+    "description": "スパイシーな麻婆豆腐、豚ひき肉入り。",
+    "main_category": "炒め物",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 3,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "豚ひき肉", "quantity_g": 200},
+      {"item_name": "豆腐", "quantity_g": 300},
+      {"item_name": "ねぎ", "quantity_g": 50},
+      {"item_name": "豆板醤", "quantity_g": 10},
+      {"item_name": "醤油", "quantity_g": 20}
+    ]
+  },
+  {
+    "recipe_id": "R017",
+    "name": "鶏照り焼き丼",
+    "description": "甘辛い照り焼きソースで仕上げた鶏肉丼。",
+    "main_category": "丼物",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 1,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "鶏もも肉", "quantity_g": 150},
+      {"item_name": "ご飯", "quantity_g": 200},
+      {"item_name": "醤油", "quantity_g": 30},
+      {"item_name": "みりん", "quantity_g": 20},
+      {"item_name": "砂糖", "quantity_g": 10}
+    ]
+  },
+  {
+    "recipe_id": "R018",
+    "name": "鮭のホイル焼き",
+    "description": "鮭と野菜をホイルで包み、オーブンで焼いたヘルシー料理。",
+    "main_category": "魚料理",
+    "meal_type_preference": ["dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "鮭切り身", "quantity_g": 200},
+      {"item_name": "玉ねぎ", "quantity_g": 100},
+      {"item_name": "にんじん", "quantity_g": 80},
+      {"item_name": "バター", "quantity_g": 10}
+    ]
+  },
+  {
+    "recipe_id": "R019",
+    "name": "ほうれん草とベーコンのソテー",
+    "description": "簡単に作れるほうれん草とベーコンの炒め物。",
+    "main_category": "副菜",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": true,
+    "ingredients": [
+      {"item_name": "ほうれん草", "quantity_g": 150},
+      {"item_name": "ベーコン", "quantity_g": 70},
+      {"item_name": "にんにく", "quantity_g": 5},
+      {"item_name": "オリーブオイル", "quantity_g": 10}
+    ]
+  },
+  {
+    "recipe_id": "R020",
+    "name": "牛肉とピーマンの細切り炒め",
+    "description": "薄切り牛肉とピーマンを使った中華風炒め物。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "牛もも肉", "quantity_g": 150},
+      {"item_name": "ピーマン", "quantity_g": 100},
+      {"item_name": "醤油", "quantity_g": 20},
+      {"item_name": "砂糖", "quantity_g": 10}
+    ]
+  },
+  {
+    "recipe_id": "R021",
+    "name": "さばの味噌煮",
+    "description": "味噌だれでじっくり煮たさばの定番料理。",
+    "main_category": "魚料理",
+    "meal_type_preference": ["dinner"],
+    "servings": 3,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "鯖", "quantity_g": 200},
+      {"item_name": "味噌", "quantity_g": 50},
+      {"item_name": "砂糖", "quantity_g": 20},
+      {"item_name": "生姜", "quantity_g": 15}
+    ]
+  },
+  {
+    "recipe_id": "R022",
+    "name": "牛すじ煮込み",
+    "description": "じっくり煮込んだ牛すじの味噌煮込み。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["dinner"],
+    "servings": 4,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "牛すじ", "quantity_g": 300},
+      {"item_name": "味噌", "quantity_g": 60},
+      {"item_name": "こんにゃく", "quantity_g": 150},
+      {"item_name": "長ネギ", "quantity_g": 100}
+    ]
+  },
+  {
+    "recipe_id": "R023",
+    "name": "たまご焼き",
+    "description": "甘めの出汁を使ったふわふわのだし巻き卵。",
+    "main_category": "副菜",
+    "meal_type_preference": ["breakfast", "lunch"],
+    "servings": 2,
+    "is_side_dish": true,
+    "ingredients": [
+      {"item_name": "卵Mサイズ", "quantity_g": 100},
+      {"item_name": "砂糖", "quantity_g": 15},
+      {"item_name": "だし汁", "quantity_g": 30},
+      {"item_name": "醤油", "quantity_g": 5}
+    ]
+  },
+  {
+    "recipe_id": "R024",
+    "name": "和風サラダチキン",
+    "description": "ヘルシーな鶏胸肉を使った和風サラダチキン。",
+    "main_category": "サラダ",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "鶏むね肉", "quantity_g": 200},
+      {"item_name": "レタス", "quantity_g": 100},
+      {"item_name": "大根", "quantity_g": 50},
+      {"item_name": "ポン酢", "quantity_g": 20}
+    ]
+  },
+  {
+    "recipe_id": "R025",
+    "name": "豚キムチ炒め",
+    "description": "ピリ辛キムチと豚肉の炒め物。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "豚こま切れ", "quantity_g": 180},
+      {"item_name": "キムチ", "quantity_g": 100},
+      {"item_name": "ごま油", "quantity_g": 15},
+      {"item_name": "醤油", "quantity_g": 20}
+    ]
+  },
+  {
+    "recipe_id": "R026",
+    "name": "カツオのたたき",
+    "description": "表面を炙ったかつおの刺身。",
+    "main_category": "魚料理",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "かつお", "quantity_g": 150},
+      {"item_name": "にんにく", "quantity_g": 5},
+      {"item_name": "生姜", "quantity_g": 5},
+      {"item_name": "ポン酢", "quantity_g": 10}
+    ]
+  },
+  {
+    "recipe_id": "R027",
+    "name": "牛肉のすき焼き風煮",
+    "description": "甘辛いタレで煮込むすき焼き風牛肉の煮物。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["dinner"],
+    "servings": 3,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "牛もも肉", "quantity_g": 250},
+      {"item_name": "白菜", "quantity_g": 200},
+      {"item_name": "しらたき", "quantity_g": 150},
+      {"item_name": "醤油", "quantity_g": 40},
+      {"item_name": "砂糖", "quantity_g": 20}
+    ]
+  },
+  {
+    "recipe_id": "R028",
+    "name": "サーモンのムニエル",
+    "description": "レモン風味のサーモンムニエル。",
+    "main_category": "魚料理",
+    "meal_type_preference": ["dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "鮭切り身", "quantity_g": 200},
+      {"item_name": "小麦粉", "quantity_g": 30},
+      {"item_name": "バター", "quantity_g": 20},
+      {"item_name": "レモン", "quantity_g": 10}
+    ]
+  },
+  {
+    "recipe_id": "R029",
+    "name": "チキンカレー",
+    "description": "スパイシーな鶏肉カレー。ご飯と一緒にどうぞ。",
+    "main_category": "カレー",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 4,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "鶏もも肉", "quantity_g": 300},
+      {"item_name": "玉ねぎ", "quantity_g": 150},
+      {"item_name": "にんじん", "quantity_g": 100},
+      {"item_name": "ジャガイモ", "quantity_g": 150},
+      {"item_name": "カレールー", "quantity_g": 50}
+    ]
+  },
+  {
+    "recipe_id": "R030",
+    "name": "スモークサーモンサラダ",
+    "description": "スモークサーモンと野菜のさっぱりサラダ。",
+    "main_category": "サラダ",
+    "meal_type_preference": ["lunch"],
+    "servings": 2,
+    "is_side_dish": true,
+    "ingredients": [
+      {"item_name": "スモークサーモン", "quantity_g": 100},
+      {"item_name": "レタス", "quantity_g": 100},
+      {"item_name": "トマト", "quantity_g": 50},
+      {"item_name": "きゅうり", "quantity_g": 50},
+      {"item_name": "オリーブオイル", "quantity_g": 10}
+    ]
+  },
+  {
+    "recipe_id": "R031",
+    "name": "鶏むね肉のグリル",
+    "description": "ヘルシーにグリルした鶏むね肉。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "鶏むね肉", "quantity_g": 180},
+      {"item_name": "オリーブオイル", "quantity_g": 10}
+    ]
+  },
+  {
+    "recipe_id": "R032",
+    "name": "豚バラと白菜の煮物",
+    "description": "豚バラと白菜を使った和風の煮込み料理。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["dinner"],
+    "servings": 3,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "豚バラ肉", "quantity_g": 200},
+      {"item_name": "白菜", "quantity_g": 250},
+      {"item_name": "醤油", "quantity_g": 30}
+    ]
+  },
+  {
+    "recipe_id": "R033",
+    "name": "鮭と野菜のホイル焼き",
+    "description": "鮭と旬の野菜をホイルで包んだヘルシーホイル焼き。",
+    "main_category": "魚料理",
+    "meal_type_preference": ["dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "鮭切り身", "quantity_g": 180},
+      {"item_name": "玉ねぎ", "quantity_g": 100},
+      {"item_name": "にんじん", "quantity_g": 80}
+    ]
+  },
+  {
+    "recipe_id": "R034",
+    "name": "牛ヒレ肉のステーキ",
+    "description": "脂控えめ、柔らかい牛ヒレ肉のステーキ。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["dinner"],
+    "servings": 1,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "牛ヒレ肉", "quantity_g": 150},
+      {"item_name": "塩", "quantity_g": 2},
+      {"item_name": "胡椒", "quantity_g": 1}
+    ]
+  },
+  {
+    "recipe_id": "R035",
+    "name": "ツナとアボカドのサラダ",
+    "description": "ツナ缶とアボカドを使った簡単サラダ。",
+    "main_category": "サラダ",
+    "meal_type_preference": ["lunch"],
+    "servings": 2,
+    "is_side_dish": true,
+    "ingredients": [
+      {"item_name": "ツナ缶", "quantity_g": 70},
+      {"item_name": "アボカド", "quantity_g": 100},
+      {"item_name": "レモン汁", "quantity_g": 10}
+    ]
+  },
+  {
+    "recipe_id": "R036",
+    "name": "オートミールとバナナの朝食",
+    "description": "オートミールとバナナを使った栄養満点の朝食。",
+    "main_category": "朝食",
+    "meal_type_preference": ["breakfast"],
+    "servings": 1,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "オートミール", "quantity_g": 50},
+      {"item_name": "バナナ", "quantity_g": 100},
+      {"item_name": "牛乳", "quantity_g": 100}
+    ]
+  },
+  {
+    "recipe_id": "R037",
+    "name": "鶏レバーの甘辛煮",
+    "description": "たんぱく質豊富な鶏レバーの甘辛い煮物。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": true,
+    "ingredients": [
+      {"item_name": "鶏レバー", "quantity_g": 150},
+      {"item_name": "醤油", "quantity_g": 30},
+      {"item_name": "砂糖", "quantity_g": 15}
+    ]
+  },
+  {
+    "recipe_id": "R038",
+    "name": "鯖の味噌煮",
+    "description": "鯖を味噌で煮たごはんによく合う一品。",
+    "main_category": "魚料理",
+    "meal_type_preference": ["dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "鯖", "quantity_g": 180},
+      {"item_name": "味噌", "quantity_g": 50},
+      {"item_name": "砂糖", "quantity_g": 20}
+    ]
+  },
+  {
+    "recipe_id": "R039",
+    "name": "豚肉とピーマンの炒め物",
+    "description": "豚肉とピーマンを使った簡単炒め物。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["lunch"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "豚ロース", "quantity_g": 150},
+      {"item_name": "ピーマン", "quantity_g": 100},
+      {"item_name": "醤油", "quantity_g": 20}
+    ]
+  },
+  {
+    "recipe_id": "R040",
+    "name": "納豆と卵の混ぜご飯",
+    "description": "納豆と卵を混ぜて栄養満点のご飯。",
+    "main_category": "朝食",
+    "meal_type_preference": ["breakfast"],
+    "servings": 1,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "納豆", "quantity_g": 50},
+      {"item_name": "卵Mサイズ", "quantity_g": 50},
+      {"item_name": "ご飯", "quantity_g": 150}
+    ]
+  },
+  {
+    "recipe_id": "R041",
+    "name": "野菜炒め",
+    "description": "キャベツ、もやし、にんじんを使ったヘルシー炒め。",
+    "main_category": "副菜",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 3,
+    "is_side_dish": true,
+    "ingredients": [
+      {"item_name": "キャベツ", "quantity_g": 150},
+      {"item_name": "もやし", "quantity_g": 100},
+      {"item_name": "にんじん", "quantity_g": 80}
+    ]
+  },
+  {
+    "recipe_id": "R042",
+    "name": "牛肉と玉ねぎのカレー",
+    "description": "牛肉と玉ねぎをたっぷり使ったカレー。",
+    "main_category": "カレー",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 4,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "牛肩ロース", "quantity_g": 250},
+      {"item_name": "玉ねぎ", "quantity_g": 150},
+      {"item_name": "カレールー", "quantity_g": 50}
+    ]
+  },
+  {
+    "recipe_id": "R043",
+    "name": "卵とほうれん草の炒め物",
+    "description": "簡単にできる卵とほうれん草の栄養満点炒め。",
+    "main_category": "副菜",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": true,
+    "ingredients": [
+      {"item_name": "卵Mサイズ", "quantity_g": 100},
+      {"item_name": "ほうれん草", "quantity_g": 150},
+      {"item_name": "オリーブオイル", "quantity_g": 10}
+    ]
+  },
+  {
+    "recipe_id": "R044",
+    "name": "鶏肉のトマト煮込み",
+    "description": "鶏肉をトマトソースで煮込んだイタリアン風。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["dinner"],
+    "servings": 3,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "鶏もも肉", "quantity_g": 300},
+      {"item_name": "トマト", "quantity_g": 200},
+      {"item_name": "玉ねぎ", "quantity_g": 100}
+    ]
+  },
+  {
+    "recipe_id": "R045",
+    "name": "ブロッコリーとベーコンの炒め物",
+    "description": "ベーコンの旨味とブロッコリーの相性抜群。",
+    "main_category": "副菜",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": true,
+    "ingredients": [
+      {"item_name": "ブロッコリー", "quantity_g": 150},
+      {"item_name": "ベーコン", "quantity_g": 70}
+    ]
+  },
+  {
+    "recipe_id": "R046",
+    "name": "エビのガーリック炒め",
+    "description": "香ばしいガーリック風味のエビ炒め。",
+    "main_category": "魚介料理",
+    "meal_type_preference": ["dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "エビ", "quantity_g": 200},
+      {"item_name": "ニンニク", "quantity_g": 10},
+      {"item_name": "オリーブオイル", "quantity_g": 15}
+    ]
+  },
+  {
+    "recipe_id": "R047",
+    "name": "カボチャの煮物",
+    "description": "甘くホクホクしたかぼちゃの和風煮物。",
+    "main_category": "副菜",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 3,
+    "is_side_dish": true,
+    "ingredients": [
+      {"item_name": "かぼちゃ", "quantity_g": 200},
+      {"item_name": "醤油", "quantity_g": 30},
+      {"item_name": "みりん", "quantity_g": 20}
+    ]
+  },
+  {
+    "recipe_id": "R048",
+    "name": "鮭のおにぎり",
+    "description": "焼いた鮭を具材にしたおにぎり。",
+    "main_category": "軽食",
+    "meal_type_preference": ["lunch", "snack"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "白米ごはん", "quantity_g": 180},
+      {"item_name": "鮭切り身", "quantity_g": 50}
+    ]
+  },
+  {
+    "recipe_id": "R049",
+    "name": "牛肉とピーマンの炒め物",
+    "description": "牛肉とシャキシャキのピーマンを使った炒め物。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "牛もも肉", "quantity_g": 150},
+      {"item_name": "ピーマン", "quantity_g": 100},
+      {"item_name": "醤油", "quantity_g": 25}
+    ]
+  },
+  {
+    "recipe_id": "R050",
+    "name": "豚肉とキャベツの味噌炒め",
+    "description": "豚肉とキャベツを味噌で炒めたご飯に合う一品。",
+    "main_category": "肉料理",
+    "meal_type_preference": ["lunch", "dinner"],
+    "servings": 2,
+    "is_side_dish": false,
+    "ingredients": [
+      {"item_name": "豚バラ肉", "quantity_g": 150},
+      {"item_name": "キャベツ", "quantity_g": 100},
+      {"item_name": "味噌", "quantity_g": 30}
+    ]
+  }
+]

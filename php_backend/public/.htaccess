@@ -1,0 +1,15 @@
+<IfModule mod_rewrite.c>
+    # RewriteEngine을 활성화합니다.
+    RewriteEngine On
+
+    # 요청된 파일명이 실제로 존재하면 rewrite 규칙을 적용하지 않습니다.
+    RewriteCond %{REQUEST_FILENAME} !-f
+    # 요청된 파일명이 디렉토리로 존재하면 rewrite 규칙을 적용하지 않습니다.
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # 모든 요청을 index.php로 보냅니다. [QSA]는 기존 쿼리 스트링을 보존하고, [L]은 마지막 규칙임을 나타냅니다.
+    # XAMPP 설정에 따라 웹 루트가 다를 경우, RewriteBase /your_project_subfolder/ 와 같이 설정이 필요할 수 있습니다.
+    # 예를 들어 http://localhost/my_project/public/ 이 웹 루트라면 RewriteBase /my_project/public/
+    # 일반적으로 XAMPP 기본 설정에서는 아래 라인으로 잘 동작합니다.
+    RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>
